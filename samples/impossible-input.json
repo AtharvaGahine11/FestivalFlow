@@ -1,0 +1,18 @@
+{
+  "name": "Impossible Mandatory Allocation Sample",
+  "volunteers": ["Atharva", "Rahul"],
+  "activities": [
+    { "name": "Registration", "mandatory": true, "priority": 9 },
+    { "name": "Stage", "mandatory": true, "priority": 10 },
+    { "name": "Photography", "mandatory": true, "priority": 7 }
+  ],
+  "scores": [
+    [9, 8, 7],
+    [6, 5, 4]
+  ],
+  "compatible": [
+    [true, true, true],
+    [true, true, true]
+  ],
+  "expectedFeasible": false
+}
